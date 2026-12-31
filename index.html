@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>塔防打字通</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101d43'/%3E%3Crect x='6' y='6' width='52' height='52' rx='10' fill='none' stroke='%23ffc45c' stroke-width='3'/%3E%3Ctext x='32' y='46' font-family='Consolas,monospace' font-size='36' font-weight='700' text-anchor='middle' fill='%23ffc45c'%3ET%3C/text%3E%3C/svg%3E">
 <style>
 :root{
   --amber:#ffc45c;--amber2:#ff8a3d;--cyan:#6fe4ff;--red:#ff5d6c;--green:#6ce6a0;
@@ -85,7 +86,7 @@ body::before{
 .kb-key{width:26px;height:21px;display:grid;place-items:center;font-size:11px;font-family:Consolas,monospace;
   color:#a7b5d8;background:rgba(19,25,42,.92);border:1px solid rgba(120,145,200,.18);
   border-bottom:2px solid rgba(0,0,0,.55);transition:background .1s,color .1s,transform .06s;
-  touch-action:manipulation;cursor:pointer}
+  touch-action:manipulation;cursor:pointer;pointer-events:auto}
 .kb-key.off{opacity:.16}
 .kb-key.shift{width:38px;font-size:10px;letter-spacing:1px}
 .kb-key.target{color:#241505;background:linear-gradient(180deg,#ffe49a,#ffb347);
